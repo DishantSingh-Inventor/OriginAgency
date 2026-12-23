@@ -112,8 +112,9 @@ const organizationSchema = {
       "@type": "Person",
       name: "Dishant Singh",
       jobTitle: "Co-Founder — ORIGIN AI, InsightX Research & Origin Agency",
-      url: `${SITE_URL}/dishant-singh`,
+      url: "https://portfolio-dishant-singh.vercel.app/",
       sameAs: [
+        "https://portfolio-dishant-singh.vercel.app/",
         "https://www.linkedin.com/in/dishant-singh-2b8090397/",
         "https://github.com/DishantSingh-Inventor",
         "https://www.instagram.com/dishugamersssssssz/",
@@ -149,7 +150,7 @@ const dishantPersonSchema = {
   description:
     "Dishant Singh is an Indian tech entrepreneur, AI & robotics inventor, and Co-Founder of ORIGIN AI, InsightX Research, and Origin Agency based in New Delhi, India.",
   image: `${SITE_URL}/dishant-singh.jpg`,
-  url: `${SITE_URL}/dishant-singh`,
+  url: "https://portfolio-dishant-singh.vercel.app/",
   jobTitle: "Co-Founder of ORIGIN AI, InsightX Research & Origin Agency",
   address: {
     "@type": "PostalAddress",
@@ -199,6 +200,7 @@ const dishantPersonSchema = {
     "Search Engine Optimization",
   ],
   sameAs: [
+    "https://portfolio-dishant-singh.vercel.app/",
     "https://www.linkedin.com/in/dishant-singh-2b8090397/",
     "https://github.com/DishantSingh-Inventor",
     "https://www.instagram.com/dishugamersssssssz/",
